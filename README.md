@@ -9,3 +9,5 @@ Hi there 👋😄
 - If you have any cool projects you want to collaborate on, please share them with me :hatching_chick: 
 
 - If you have any questions, or wanna talk to me, you can always reach out at contact@dziniar.dev! 📫
+
+- I am also available at [my linkedin](linkedin.com/in/denysziniar ) :link: 
