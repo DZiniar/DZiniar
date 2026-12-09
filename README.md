@@ -10,4 +10,4 @@ Hi there 👋😄
 
 - If you have any questions, or wanna talk to me, you can always reach out at contact@dziniar.dev! 📫
 
-- I am also available at [my linkedin](linkedin.com/in/denysziniar ) :link: 
+- I am also available at [my linkedin](https://linkedin.com/in/denysziniar) :link: 
